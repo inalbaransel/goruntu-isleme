@@ -1,0 +1,4 @@
+Donusum  |  Foto SAD  max |  16.7M renk SAD  max
+HSV      |       229    1 |            6582    1
+YCrCb    |         0    0 |               0    0
+XYZ      |         0    0 |               0    0
