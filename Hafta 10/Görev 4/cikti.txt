@@ -1,0 +1,21 @@
+======================================================================
+  HAFTA 10 - GOREV 4: Kendi SGM gerceklememiz (Census + 8 yon)
+======================================================================
+Resim 384x288, fark 0..31, P1=8, P2=96
+Degerlendirme: sag (col3) referans, gercek fark haritasina gore, kenar 18 px haric
+
+Yontem                             Kotu(>2px)  Ort.hata  Kapsama     Sure
+cv2.StereoSGBM (referans)                5.5%      0.81    92.7%    0.01s
+Kendi SGM (P1=8, P2=96)                  4.6%      0.58    92.4%    0.33s
+
+[Smoothness deneyi] (sol-sag kontrolu kapali, kapsama hep %100)
+  P1    P2 Kotu(>2px)  Ort.hata
+   0     0      26.1%      2.16   P=0 (yumusatma yok = WTA)
+   2    24       9.0%      1.10   zayif
+   8    96       8.3%      0.93   secilen
+  30   400      12.0%      1.10   guclu
+ 120  2000      17.3%      1.87   asiri
+
+Sadece 2 yatay yon (8 yerine)      : %9.5 kotu, ort. hata 1.04
+
+Kaydedildi: karsilastirma.png, smoothness.png, kendi_sgm.png

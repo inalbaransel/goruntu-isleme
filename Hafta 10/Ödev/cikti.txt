@@ -1,0 +1,15 @@
+==============================================================================
+  HAFTA 10 - ODEV: Seyrek (kenar tabanli) stereo vs yogun stereo
+==============================================================================
+Canny kenar pikseli: 11262  -> yatay kenarlar atildiktan sonra: 6816  (resmin %6.2'i)
+
+                                         --- tum resim ---     -- kenar pikselleri --
+Yontem                          Kotu>2px Ort.hata  Kapsama    Kotu>2px Ort.hata  Sure(ms) Gecerli px
+Seyrek: kenar (tum yonler)         12.9%     1.26     9.1%       10.1%     1.12     114.7       8827
+Seyrek: kenar (yatay haric)        10.1%     1.12     5.9%       10.1%     1.12      76.5       5804
+Yogun: cv2.StereoBM                 6.5%     0.85    81.8%        8.2%     1.01       1.4      81002
+Yogun: cv2.StereoSGBM               5.5%     0.81    92.7%        7.5%     1.00       1.8      98072
+Yogun: kendi BM (Gorev 2)           7.1%     0.81    80.0%        7.5%     0.83     133.0      79279
+Yogun: kendi SGM (Gorev 4)          4.6%     0.58    92.4%        7.0%     0.87     346.7      98132
+
+Kaydedildi: karsilastirma.png, seyrek_fark.png
