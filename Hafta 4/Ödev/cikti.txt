@@ -1,0 +1,29 @@
+==================================================================
+   HAFTA 4 - ODEV: Sifirdan Canny
+==================================================================
+Esikler: alt=50, ust=100   Gauss 5x5 sigma=1.4
+
+Adim sureleri (kendi kodumuz):
+  1) Gurultu bastirma (Gauss 5x5) :    6.03 ms
+  2) Sobel gradyan               :    9.34 ms
+  3) Non-maximum suppression     :    5.27 ms
+  4) Hysteresis                  :   45.98 ms
+  Toplam                         :   83.78 ms
+cv2.Canny (yalniz Canny)         :    0.44 ms
+cv2.Canny (bizim Gauss dahil)    :    5.02 ms
+
+Piksel sayilari:
+  |G| > alt esik (NMS once):  72556
+  NMS sonrasi > 0         :  60318
+  Guclu / zayif aday      :  11102 /  12760
+  Son kenar pikseli       :  18251
+  cv2.Canny kenar pikseli :  18404
+
+Kendi Canny vs cv2.Canny: piksel uyumu %99.42,  F1(1px) = 0.986
+
+Sentetik goruntude dogruluk (tolerans 2 px):
+  s= 5 esik=(25,50)  kendi F1=1.000 (P=1.000 R=1.000)   cv2 F1=1.000 (P=1.000 R=1.000)
+  s=15 esik=(40,80)  kendi F1=0.986 (P=0.999 R=0.973)   cv2 F1=0.986 (P=1.000 R=0.973)
+  s=30 esik=(60,120)  kendi F1=0.950 (P=0.973 R=0.928)   cv2 F1=0.949 (P=0.971 R=0.928)
+
+Kaydedildi: adimlar.png, kendi_vs_opencv.png, kendi_canny.png

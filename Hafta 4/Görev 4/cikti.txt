@@ -1,0 +1,26 @@
+==================================================================
+   HAFTA 4 - GOREV 4: Sobel vs Prewitt
+==================================================================
+
+[1] Gercek goruntu (Gauss 5x5 sonrasi)
+  |G| max            Prewitt=412   Sobel=561
+  Toplam |G| orani (Sobel/Prewitt) : 1.348   (teorik basamak kenar: 4/3 = 1.333)
+  Korelasyon                        : 0.9996
+  Normalize fark ortalamasi         : 0.0021
+
+[2] Sentetik goruntu - en iyi esikte F1 (tolerans 2 px)
+  gurultu s | Prewitt ham  Sobel ham |  Prewitt+G  Sobel+G
+          0 |       1.000      1.000 |      1.000    1.000
+         10 |       0.984      0.975 |      1.000    1.000
+         20 |       0.916      0.901 |      0.971    0.970
+         30 |       0.769      0.745 |      0.937    0.932
+
+[3] Yon bagimsizligi (daire kenarinda |G| degisim katsayisi, kucuk = iyi)
+  Prewitt : std/ort = 0.0369   (min=672, max=797, max/min=1.186)
+  Sobel   : std/ort = 0.0291   (min=942, max=1113, max/min=1.182)
+
+[4] Calisma suresi (512x512, Gx+Gy+|G|, 200 tekrar ortalamasi)
+  Prewitt : 0.399 ms
+  Sobel   : 0.415 ms
+
+Kaydedildi: karsilastirma.png

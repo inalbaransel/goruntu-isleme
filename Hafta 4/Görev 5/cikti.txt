@@ -1,0 +1,20 @@
+==================================================================
+   HAFTA 4 - GOREV 5: 3x3 Laplacian (Sobel / Prewitt ile kiyas)
+==================================================================
+
+Sentetik goruntu (gurultu s=12, Gauss 5x5 sonrasi), tolerans 2 px
+  Yontem                       Precision  Recall     F1 Kalinlik*
+  Laplacian-4 |L|>esik             0.942   0.892  0.916      1.51
+  Laplacian-4 sifir gecisi         0.962   0.847  0.901      0.68
+  Laplacian-8 |L|>esik             0.938   0.925  0.931      1.91
+  Laplacian-8 sifir gecisi         0.933   0.903  0.918      0.82
+  Sobel |G|>esik                   0.997   0.998  0.997      3.28
+  Prewitt |G|>esik                 0.997   0.998  0.998      3.32
+  * Kalinlik = bulunan kenar pikseli / gercek kenar pikseli (1'e yakin = ince kenar)
+
+Gercek goruntu: sifir gecisi kenar piksel orani (esik %15)
+  Laplacian-4 Gauss YOK : %14.1
+  Laplacian-4 Gauss VAR : %10.1
+  Laplacian-8 Gauss VAR : %9.3
+
+Kaydedildi: laplacian4.png, laplacian4_sifir_gecisi.png, laplacian8_sifir_gecisi.png, karsilastirma.png, sentetik_karsilastirma.png

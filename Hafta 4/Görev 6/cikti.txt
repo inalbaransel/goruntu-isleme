@@ -1,0 +1,24 @@
+======================================================================
+   HAFTA 4 - GOREV 6: 7x7 LoG (sigma=1.0)
+======================================================================
+LoG kernel (toplam = -1.14e-08):
+[[ 0.     0.003  0.009  0.013  0.009  0.003  0.   ]
+ [ 0.003  0.018  0.039  0.043  0.039  0.018  0.003]
+ [ 0.009  0.039  0.    -0.096  0.     0.039  0.009]
+ [ 0.013  0.043 -0.096 -0.318 -0.096  0.043  0.013]
+ [ 0.009  0.039  0.    -0.096  0.     0.039  0.009]
+ [ 0.003  0.018  0.039  0.043  0.039  0.018  0.003]
+ [ 0.     0.003  0.009  0.013  0.009  0.003  0.   ]]
+
+Sentetik goruntu - F1 (her yonteme kendi en iyi esigi, tolerans 2 px)
+  Yontem                s=5     s=15    s=30  
+  Sobel (ham)           1.000   0.959   0.745 
+  Sobel (Gauss)         1.000   0.988   0.932 
+  Prewitt (ham)         1.000   0.961   0.769 
+  Prewitt (Gauss)       1.000   0.990   0.937 
+  Laplacian (ham)       0.932   0.470   0.175 
+  Laplacian (Gauss)     0.975   0.836   0.509 
+  LoG 7x7               0.996   0.841   0.495 
+
+LoG ile 'Gauss 7x7 -> Laplacian' iki adimli sonuc korelasyonu: 0.984
+Kaydedildi: log_cevap.png, log_sifir_gecisi.png, log_kernel.png, karsilastirma.png, sentetik_karsilastirma.png

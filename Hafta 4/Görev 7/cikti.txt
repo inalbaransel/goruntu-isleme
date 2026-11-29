@@ -1,0 +1,43 @@
+==============================================================================
+   HAFTA 4 - GOREV 7: Canny ve diger kenar bulucular (sure + dogruluk)
+==============================================================================
+
+[Dogruluk] Sentetik goruntu, tolerans 2 px
+
+  Gurultu sigma = 5
+  Yontem     Parametre Precision  Recall     F1 Kalinlik
+  Prewitt           29     1.000   1.000  1.000     3.73
+  Sobel             31     1.000   1.000  1.000     3.61
+  Laplacian       0.22     0.978   0.973  0.975     1.01
+  LoG 7x7         0.18     0.997   0.995  0.996     1.06
+  Canny             40     1.000   1.000  1.000     1.05
+
+  Gurultu sigma = 15
+  Yontem     Parametre Precision  Recall     F1 Kalinlik
+  Prewitt           47     0.990   0.989  0.990     3.16
+  Sobel             49     0.992   0.984  0.988     3.05
+  Laplacian       0.36     0.872   0.804  0.836     0.68
+  LoG 7x7         0.36     0.895   0.793  0.841     0.71
+  Canny            115     0.982   0.986  0.984     1.06
+
+  Gurultu sigma = 30
+  Yontem     Parametre Precision  Recall     F1 Kalinlik
+  Prewitt           81     0.957   0.918  0.937     1.93
+  Sobel             83     0.964   0.900  0.931     1.80
+  Laplacian       0.56     0.570   0.460  0.509     0.35
+  LoG 7x7         0.56     0.597   0.423  0.495     0.29
+  Canny            220     0.971   0.898  0.933     1.00
+
+[Sure] 512x512 gercek goruntu, Gauss dahil, 1 cekirdek, 100 tekrar ortalamasi
+  Prewitt   :  0.656 ms
+  Sobel     :  0.652 ms
+  Laplacian :  4.000 ms
+  LoG 7x7   :  3.354 ms
+  Canny     :  1.451 ms
+  Gercek goruntu kenar piksel orani Prewitt   : %12.2
+  Gercek goruntu kenar piksel orani Sobel     : %11.2
+  Gercek goruntu kenar piksel orani Laplacian : %1.9
+  Gercek goruntu kenar piksel orani LoG 7x7   : %1.8
+  Gercek goruntu kenar piksel orani Canny     : %10.2
+
+Kaydedildi: canny.png, karsilastirma.png, sentetik_karsilastirma.png, zoom_goz.png
