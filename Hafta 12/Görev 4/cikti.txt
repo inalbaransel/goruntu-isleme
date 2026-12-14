@@ -1,0 +1,12 @@
+=== konveyor_kolay.mp4 (eşik 0.8)
+  Sayım: 19   doğru cevap: 19 hedef parça (+0 sayılmaması gereken diğer parça)
+  Sayılanların türü: {'hedef': 19, 'square': 0, 'hex': 0, 'yok': 0}  -> kaçan hedef: 0, yanlış sayım: 0
+  Geçiş kareleri (doğru): [115, 142, 177, 207, 241, 260, 284, 319, 344, 361, 394, 420, 439, 466, 497, 519, 545, 574, 598]
+  Geçiş kareleri (bizim): [115, 142, 177, 207, 241, 260, 284, 319, 344, 361, 394, 419, 439, 466, 497, 519, 545, 574, 598]
+  Kare farkı (bizim - doğru): [np.int64(-1), np.int64(0)]
+=== konveyor_zor.mp4 (eşik 0.8)
+  Sayım: 14   doğru cevap: 14 hedef parça (+7 sayılmaması gereken diğer parça)
+  Sayılanların türü: {'hedef': 14, 'square': 0, 'hex': 0, 'yok': 0}  -> kaçan hedef: 0, yanlış sayım: 0
+  Geçiş kareleri (doğru): [113, 125, 164, 192, 209, 242, 261, 292, 364, 396, 412, 443, 482, 573]
+  Geçiş kareleri (bizim): [113, 124, 164, 192, 209, 242, 261, 292, 364, 396, 412, 443, 482, 573]
+  Kare farkı (bizim - doğru): [np.int64(-1), np.int64(0)]

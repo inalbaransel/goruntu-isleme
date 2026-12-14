@@ -1,0 +1,14 @@
+--- fikstur_A
+TM_SQDIFF          en iyi merkez=(100.0,430.0) değer=1.914e+04  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=1.901e+07
+TM_SQDIFF_NORMED   en iyi merkez=(100.0,430.0) değer=0.0002275  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=0.3224
+TM_CCORR           en iyi merkez=(430.0,210.0) değer=8.419e+07  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=5.324e+07
+TM_CCORR_NORMED    en iyi merkez=(100.0,320.0) değer=0.9999  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=0.9031
+TM_CCOEFF          en iyi merkez=(210.0,210.0) değer=9.637e+06  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=4.546e+05
+TM_CCOEFF_NORMED   en iyi merkez=(100.0,430.0) değer=0.9991  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=0.07402
+--- fikstur_B
+TM_SQDIFF          en iyi merkez=(540.0,320.0) değer=1.242e+06  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=4.081e+07
+TM_SQDIFF_NORMED   en iyi merkez=(540.0,320.0) değer=0.01599  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=1
+TM_CCORR           en iyi merkez=(580.0,281.0) değer=7.743e+07  en yakın doğru cebe   55.9 px -> YANLIŞ   | boş cepteki değer=2.716e+07
+TM_CCORR_NORMED    en iyi merkez=(540.0,320.0) değer=0.9953  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=0.8966
+TM_CCOEFF          en iyi merkez=(540.0,210.0) değer=7.667e+06  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=1.636e+05
+TM_CCOEFF_NORMED   en iyi merkez=(540.0,320.0) değer=0.9597  en yakın doğru cebe    0.0 px -> DOĞRU   | boş cepteki değer=0.04967

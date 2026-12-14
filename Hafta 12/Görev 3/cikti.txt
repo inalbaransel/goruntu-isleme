@@ -1,0 +1,33 @@
+=== 1) Doğruluk ve süre (fikstur_A)
+SSD  / TM_SQDIFF         boyut (463, 683) = (463, 683) | maks fark 1, ort. fark 0.0684, göreli maks fark 4.30e-08
+                         süre: kendi    26.7 ms, OpenCV   7.72 ms  (OpenCV 3x hızlı)
+NCC  / TM_CCOEFF_NORMED  boyut (463, 683) = (463, 683) | maks fark 4.67e-05, ort. fark 1.83e-06, göreli maks fark 4.68e-05
+                         süre: kendi    38.7 ms, OpenCV   8.15 ms  (OpenCV 5x hızlı)
+En iyi konum aynı mı? SSD: True  NCC: True
+Σ I·T: doğrudan (sliding_window_view+einsum) 493 ms, FFT 10.7 ms, göreli maks fark 7.1e-16
+Çift for döngüsüyle SSD tüm resim için tahmini süre: 4873 ms
+
+=== 2) fikstur_B (eğimli ışık) üzerinde
+my_ssd: doğru takılı 17 parçanın skor aralığı [1.242e+06, 2.112e+07] (oran 17.0)
+        en kötü doğru parça 2.112e+07, en iyi boş cep 2.14e+07 -> tek eşikle AYRILABİLİR
+        satır 0:     (bos)   1.2e+07  6.63e+06     (dol)  3.02e+06   3.7e+06
+        satır 1:  1.67e+07  8.45e+06  3.84e+06     (bos)  1.25e+06  1.51e+06
+        satır 2:  1.66e+07   8.4e+06     (dol)  1.82e+06  1.24e+06     (bos)
+        satır 3:  2.11e+07   1.2e+07     (bos)  3.85e+06     (kus)  3.63e+06
+my_ncc: doğru takılı 17 parçanın skor aralığı [0.9305, 0.9597] (oran 1.0)
+        en kötü doğru parça 0.9305, en iyi boş cep 0.0514 -> tek eşikle AYRILABİLİR
+        satır 0:     (bos)     0.943     0.949     (dol)     0.952     0.952
+        satır 1:     0.938     0.949     0.955     (bos)     0.959     0.959
+        satır 2:     0.937     0.949     (dol)     0.959      0.96     (bos)
+        satır 3:     0.931     0.945     (bos)     0.955     (kus)     0.954
+
+Sabit eşikle bulunan parça sayısı (NMS sonrası):
+  SSD < 2.0e+06:  4
+  SSD < 5.0e+06: 10
+  SSD < 1.0e+07: 31
+  SSD < 2.0e+07: 191
+  SSD < 2.5e+07: 219
+  NCC >    0.50: 19
+  NCC >    0.70: 18
+  NCC >    0.80: 18
+  NCC >    0.90: 17

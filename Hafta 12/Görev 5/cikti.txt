@@ -1,0 +1,41 @@
+Doğru cevap: 14 hedef, 7 diğer parça çizgiyi geçiyor (4 kare pul + 3 somun)
+
+Eşik tablosu – sablon_konveyor.png (zor video)
+| Eşik | Sayım | Hedef (doğru) | Kaçan hedef | Kare pul | Somun | Diğer |
+|---|---|---|---|---|---|---|
+| 0.50 | 21 | 14 | 0 | 4 | 3 | 0 |
+| 0.55 | 21 | 14 | 0 | 4 | 3 | 0 |
+| 0.60 | 18 | 14 | 0 | 4 | 0 | 0 |
+| 0.65 | 18 | 14 | 0 | 4 | 0 | 0 |
+| 0.70 | 18 | 14 | 0 | 4 | 0 | 0 |
+| 0.75 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.80 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.85 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.90 | 10 | 10 | 4 | 0 | 0 | 0 |
+
+Nesne türüne göre skor (her karede nesnenin üstündeki tepe):
+  hedef   n=2097  min 0.87  %5 0.88  medyan 0.95  maks 0.98
+  square  n= 587  min 0.70  %5 0.70  medyan 0.71  maks 0.71
+  hex     n= 457  min 0.58  %5 0.58  medyan 0.59  maks 0.60
+
+Eşik tablosu – sablon_parca.png (FİKSTÜR şablonu, zor video)
+| Eşik | Sayım | Hedef (doğru) | Kaçan hedef | Kare pul | Somun | Diğer |
+|---|---|---|---|---|---|---|
+| 0.50 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.55 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.60 | 14 | 14 | 0 | 0 | 0 | 0 |
+| 0.65 | 10 | 10 | 4 | 0 | 0 | 0 |
+| 0.70 | 8 | 8 | 6 | 0 | 0 | 0 |
+| 0.75 | 0 | 0 | 14 | 0 | 0 | 0 |
+| 0.80 | 0 | 0 | 14 | 0 | 0 | 0 |
+| 0.85 | 0 | 0 | 14 | 0 | 0 | 0 |
+| 0.90 | 0 | 0 | 14 | 0 | 0 | 0 |
+
+Fikstür şablonu ile nesne türüne göre skor:
+  hedef   min 0.61  %5 0.62  medyan 0.70  maks 0.74
+  square  min 0.38  %5 0.38  medyan 0.39  maks 0.39
+  hex     min 0.37  %5 0.37  medyan 0.38  maks 0.39
+
+Şablonların karşılaştırması:
+  sablon_konveyor: (66, 66), arka plan (köşe 6x6) ort. 56, parça ort. 182
+  sablon_parca   : (68, 68), arka plan (köşe 6x6) ort. 138, parça ort. 182
