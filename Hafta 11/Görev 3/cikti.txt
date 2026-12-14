@@ -1,0 +1,2 @@
+Resim 512x512, hücre ızgarası 64x64
+skimage HOG vektör boyu: 142884  (beklenen 142884)

@@ -1,0 +1,3 @@
+SIFT: 1202 anahtar nokta, tanımlayıcı boyutu (1202, 128)
+Ölçek (çap) aralığı: 1.8 - 72.4 px, medyan 2.9
+45° + 0.7x: 689 nokta, 423 iyi eşleşme, 403 tanesi doğru (%95.3)
